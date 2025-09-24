@@ -1,0 +1,16 @@
+*.class
+*.jar
+*.war
+*.ear
+
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+*.log
+*.swp
+
+target/
+build/
+out/
